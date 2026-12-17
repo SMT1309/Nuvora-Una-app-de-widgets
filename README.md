@@ -31,7 +31,7 @@ Widgets de escritorio para Linux con efecto de **cristal líquido**, esquinas re
 ## Compilar (Nuvora Nova)
 
 ```bash
-git clone https://github.com/TU_USUARIO/Nuvora.git
+git clone https://github.com/SMT1309/Nuvora-una-app-de-widgets
 cd Nuvora
 cargo run --release
 ```
